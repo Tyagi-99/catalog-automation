@@ -1,0 +1,735 @@
+2026-03-22 23:49:53,104  INFO      ============================================================
+2026-03-22 23:49:53,105  INFO        CATALOG AUTOMATION � GEMINI VERSION
+2026-03-22 23:49:53,106  INFO      ============================================================
+2026-03-22 23:49:53,116  INFO      Headers found: ['image_path', 'short_description', 'vendor_url']
+2026-03-22 23:49:53,116  INFO      Loaded 4 products from products_input.xlsx
+2026-03-22 23:49:53,153  INFO      
+[1/4]  School desk
+2026-03-22 23:49:53,153  INFO        Exact product URL detected
+2026-03-22 23:49:53,154  INFO        Scraping: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1...
+2026-03-22 23:49:54,574  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633
+2026-03-22 23:49:54,578  INFO        Trying Playwright fallback...
+2026-03-22 23:50:31,962  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633", waiting until "networkidle"
+
+2026-03-22 23:50:31,963  WARNING     Little content scraped � Gemini will rely on image
+2026-03-22 23:50:31,963  INFO        Calling Gemini...
+2026-03-22 23:50:32,229  INFO        Sending image + text to Gemini
+2026-03-22 23:50:33,397  ERROR       FAILED: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 26.790176056s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 26
+}
+]
+2026-03-22 23:50:33,446  INFO        Waiting 6s...
+2026-03-22 23:50:39,447  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-22 23:50:39,447  INFO        Exact product URL detected
+2026-03-22 23:50:39,447  INFO        Scraping: https://wanruifurniture.en.made-in-china.com/product/cnoYZDFTCMWa/China-Cheap-Si...
+2026-03-22 23:50:40,564  INFO        Calling Gemini...
+2026-03-22 23:50:40,634  INFO        Sending image + text to Gemini
+2026-03-22 23:50:41,044  ERROR       FAILED: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 19.024681534s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 19
+}
+]
+2026-03-22 23:50:41,087  INFO        Waiting 6s...
+2026-03-22 23:50:47,088  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-22 23:50:47,088  INFO        Exact product URL detected
+2026-03-22 23:50:47,089  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-22 23:50:48,157  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275
+2026-03-22 23:50:48,159  INFO        Trying Playwright fallback...
+2026-03-22 23:51:19,724  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275", waiting until "networkidle"
+
+2026-03-22 23:51:19,725  WARNING     Little content scraped � Gemini will rely on image
+2026-03-22 23:51:19,725  INFO        Calling Gemini...
+2026-03-22 23:51:19,777  INFO        Sending image + text to Gemini
+2026-03-22 23:51:20,069  ERROR       FAILED: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 39.920670051s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 39
+}
+]
+2026-03-22 23:51:20,118  INFO        Waiting 6s...
+2026-03-22 23:51:26,120  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-22 23:51:26,121  INFO        Exact product URL detected
+2026-03-22 23:51:26,121  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-22 23:51:27,265  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286
+2026-03-22 23:51:27,268  INFO        Trying Playwright fallback...
+2026-03-22 23:51:58,629  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286", waiting until "networkidle"
+
+2026-03-22 23:51:58,630  WARNING     Little content scraped � Gemini will rely on image
+2026-03-22 23:51:58,630  INFO        Calling Gemini...
+2026-03-22 23:51:58,690  INFO        Sending image + text to Gemini
+2026-03-22 23:51:58,977  ERROR       FAILED: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 1.042285014s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 1
+}
+]
+2026-03-22 23:51:59,024  INFO      
+Generating PowerPoint slides...
+2026-03-22 23:51:59,312  INFO      
+============================================================
+2026-03-22 23:51:59,340  INFO      ============================================================
+2026-03-22 23:59:44,347  INFO      ============================================================
+2026-03-22 23:59:44,348  INFO        CATALOG AUTOMATION — GEMINI VERSION
+2026-03-22 23:59:44,348  INFO      ============================================================
+2026-03-22 23:59:44,359  INFO      Headers found: ['image_path', 'short_description', 'vendor_url']
+2026-03-22 23:59:44,360  INFO      Loaded 4 products from products_input.xlsx
+2026-03-22 23:59:44,383  INFO      
+[1/4]  School desk
+2026-03-22 23:59:44,384  INFO        Exact product URL detected
+2026-03-22 23:59:44,384  INFO        Scraping: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1...
+2026-03-22 23:59:45,652  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633
+2026-03-22 23:59:45,654  INFO        Trying Playwright fallback...
+2026-03-23 00:00:17,824  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633", waiting until "networkidle"
+
+2026-03-23 00:00:17,825  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:00:17,825  INFO        Calling Gemini...
+2026-03-23 00:00:17,999  INFO        Sending image + text to Gemini
+2026-03-23 00:00:18,877  ERROR       FAILED: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:00:18,940  INFO        Waiting 15s...
+2026-03-23 00:00:33,940  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 00:00:33,941  INFO        Exact product URL detected
+2026-03-23 00:00:33,941  INFO        Scraping: https://wanruifurniture.en.made-in-china.com/product/cnoYZDFTCMWa/China-Cheap-Si...
+2026-03-23 00:00:35,055  INFO        Calling Gemini...
+2026-03-23 00:00:35,125  INFO        Sending image + text to Gemini
+2026-03-23 00:00:35,466  ERROR       FAILED: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:00:35,514  INFO        Waiting 15s...
+2026-03-23 00:00:50,515  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 00:00:50,516  INFO        Exact product URL detected
+2026-03-23 00:00:50,516  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:00:51,651  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275
+2026-03-23 00:00:51,657  INFO        Trying Playwright fallback...
+2026-03-23 00:01:23,529  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275", waiting until "networkidle"
+
+2026-03-23 00:01:23,530  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:01:23,530  INFO        Calling Gemini...
+2026-03-23 00:01:23,592  INFO        Sending image + text to Gemini
+2026-03-23 00:01:23,906  ERROR       FAILED: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:01:23,963  INFO        Waiting 15s...
+2026-03-23 00:01:38,964  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 00:01:38,964  INFO        Exact product URL detected
+2026-03-23 00:01:38,965  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:01:40,433  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286
+2026-03-23 00:01:40,436  INFO        Trying Playwright fallback...
+2026-03-23 00:02:11,854  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286", waiting until "networkidle"
+
+2026-03-23 00:02:11,854  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:02:11,854  INFO        Calling Gemini...
+2026-03-23 00:02:11,913  INFO        Sending image + text to Gemini
+2026-03-23 00:02:12,232  ERROR       FAILED: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:02:12,275  INFO      
+Generating PowerPoint slides...
+2026-03-23 00:02:12,440  INFO      Saved 4 slides to catalog_slides.pptx
+2026-03-23 00:02:12,441  INFO      
+============================================================
+2026-03-23 00:02:12,441  INFO        DONE!  OK 0 success   FAIL 4 failed
+2026-03-23 00:02:12,442  INFO        Excel  : catalog_data.xlsx
+2026-03-23 00:02:12,442  INFO        Slides : catalog_slides.pptx
+2026-03-23 00:02:12,442  INFO        Log    : catalog.log
+2026-03-23 00:02:12,442  INFO      ============================================================
+2026-03-23 00:05:27,630  INFO      ============================================================
+2026-03-23 00:05:27,631  INFO        CATALOG AUTOMATION — GEMINI VERSION
+2026-03-23 00:05:27,631  INFO      ============================================================
+2026-03-23 00:05:27,640  INFO      Headers found: ['image_path', 'short_description', 'vendor_url']
+2026-03-23 00:05:27,640  INFO      Loaded 4 products from products_input.xlsx
+2026-03-23 00:05:27,659  INFO      
+[1/4]  School desk
+2026-03-23 00:05:27,660  INFO        Exact product URL detected
+2026-03-23 00:05:27,660  INFO        Scraping: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1...
+2026-03-23 00:05:29,353  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633
+2026-03-23 00:05:29,357  INFO        Trying Playwright fallback...
+2026-03-23 00:06:01,719  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633", waiting until "networkidle"
+
+2026-03-23 00:06:01,720  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:06:01,720  INFO        Calling Gemini...
+2026-03-23 00:06:01,896  INFO        Sending image + text to Gemini
+2026-03-23 00:06:02,476  ERROR       FAILED: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:06:02,532  INFO        Waiting 15s...
+2026-03-23 00:06:17,533  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 00:06:17,533  INFO        Exact product URL detected
+2026-03-23 00:06:17,533  INFO        Scraping: https://wanruifurniture.en.made-in-china.com/product/cnoYZDFTCMWa/China-Cheap-Si...
+2026-03-23 00:06:18,719  INFO        Calling Gemini...
+2026-03-23 00:06:18,794  INFO        Sending image + text to Gemini
+2026-03-23 00:06:19,276  ERROR       FAILED: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:06:19,324  INFO        Waiting 15s...
+2026-03-23 00:06:34,325  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 00:06:34,325  INFO        Exact product URL detected
+2026-03-23 00:06:34,326  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:06:35,434  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275
+2026-03-23 00:06:35,437  INFO        Trying Playwright fallback...
+2026-03-23 00:07:06,913  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275", waiting until "networkidle"
+
+2026-03-23 00:07:06,914  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:07:06,914  INFO        Calling Gemini...
+2026-03-23 00:07:06,975  INFO        Sending image + text to Gemini
+2026-03-23 00:07:07,243  ERROR       FAILED: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:07:07,285  INFO        Waiting 15s...
+2026-03-23 00:07:22,286  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 00:07:22,287  INFO        Exact product URL detected
+2026-03-23 00:07:22,287  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:07:23,381  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286
+2026-03-23 00:07:23,383  INFO        Trying Playwright fallback...
+2026-03-23 00:07:54,923  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286", waiting until "networkidle"
+
+2026-03-23 00:07:54,924  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:07:54,925  INFO        Calling Gemini...
+2026-03-23 00:07:54,983  INFO        Sending image + text to Gemini
+2026-03-23 00:07:55,266  ERROR       FAILED: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:07:55,322  INFO      
+Generating PowerPoint slides...
+2026-03-23 00:07:55,474  INFO      Saved 4 slides to catalog_slides.pptx
+2026-03-23 00:07:55,475  INFO      
+============================================================
+2026-03-23 00:07:55,475  INFO        DONE!  OK 0 success   FAIL 4 failed
+2026-03-23 00:07:55,476  INFO        Excel  : catalog_data.xlsx
+2026-03-23 00:07:55,476  INFO        Slides : catalog_slides.pptx
+2026-03-23 00:07:55,476  INFO        Log    : catalog.log
+2026-03-23 00:07:55,477  INFO      ============================================================
+2026-03-23 00:10:12,820  INFO      ============================================================
+2026-03-23 00:10:12,820  INFO        CATALOG AUTOMATION — GEMINI VERSION
+2026-03-23 00:10:12,820  INFO      ============================================================
+2026-03-23 00:10:12,828  INFO      Headers found: ['image_path', 'short_description', 'vendor_url']
+2026-03-23 00:10:12,829  INFO      Loaded 4 products from products_input.xlsx
+2026-03-23 00:10:12,849  INFO      
+[1/4]  School desk
+2026-03-23 00:10:12,849  INFO        Exact product URL detected
+2026-03-23 00:10:12,849  INFO        Scraping: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1...
+2026-03-23 00:10:14,066  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633
+2026-03-23 00:10:14,068  INFO        Trying Playwright fallback...
+2026-03-23 00:10:45,703  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/ar/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A8%D8%B3%D8%B7%D8%AD-%D8%AE%D8%B4%D8%A8%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF%D9%8A%D8%A9-%D9%85%D8%B9-%D9%83%D8%B1%D8%B3%D9%8A-%D9%81%D9%8A%D8%A8%D8%B1-%D9%82%D9%88%D9%8A/p2024342633", waiting until "networkidle"
+
+2026-03-23 00:10:45,704  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:10:45,705  INFO        Calling Gemini...
+2026-03-23 00:10:45,876  INFO        Sending image + text to Gemini
+2026-03-23 00:10:46,952  ERROR       FAILED: 404 models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:10:46,999  INFO        Waiting 15s...
+2026-03-23 00:11:02,000  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 00:11:02,001  INFO        Exact product URL detected
+2026-03-23 00:11:02,001  INFO        Scraping: https://wanruifurniture.en.made-in-china.com/product/cnoYZDFTCMWa/China-Cheap-Si...
+2026-03-23 00:11:03,256  INFO        Calling Gemini...
+2026-03-23 00:11:03,320  INFO        Sending image + text to Gemini
+2026-03-23 00:11:03,648  ERROR       FAILED: 404 models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:11:03,698  INFO        Waiting 15s...
+2026-03-23 00:11:18,699  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 00:11:18,699  INFO        Exact product URL detected
+2026-03-23 00:11:18,699  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:11:19,973  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275
+2026-03-23 00:11:19,977  INFO        Trying Playwright fallback...
+2026-03-23 00:11:51,514  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p14590275", waiting until "networkidle"
+
+2026-03-23 00:11:51,515  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:11:51,515  INFO        Calling Gemini...
+2026-03-23 00:11:51,570  INFO        Sending image + text to Gemini
+2026-03-23 00:11:52,050  ERROR       FAILED: 404 models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:11:52,092  INFO        Waiting 15s...
+2026-03-23 00:12:07,093  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 00:12:07,094  INFO        Exact product URL detected
+2026-03-23 00:12:07,094  INFO        Scraping: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3...
+2026-03-23 00:12:08,295  WARNING     requests scrape failed: 403 Client Error: Forbidden for url: https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286
+2026-03-23 00:12:08,298  INFO        Trying Playwright fallback...
+2026-03-23 00:12:39,754  WARNING     Playwright scrape failed: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://concentsa.com/en/%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8/p1823141286", waiting until "networkidle"
+
+2026-03-23 00:12:39,755  WARNING     Little content scraped — Gemini will rely on image
+2026-03-23 00:12:39,755  INFO        Calling Gemini...
+2026-03-23 00:12:39,811  INFO        Sending image + text to Gemini
+2026-03-23 00:12:40,246  ERROR       FAILED: 404 models/gemini-2.5-flash-preview-04-17 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-23 00:12:40,288  INFO      
+Generating PowerPoint slides...
+2026-03-23 00:12:40,433  INFO      Saved 4 slides to catalog_slides.pptx
+2026-03-23 00:12:40,434  INFO      
+============================================================
+2026-03-23 00:12:40,434  INFO        DONE!  OK 0 success   FAIL 4 failed
+2026-03-23 00:12:40,435  INFO        Excel  : catalog_data.xlsx
+2026-03-23 00:12:40,435  INFO        Slides : catalog_slides.pptx
+2026-03-23 00:12:40,436  INFO        Log    : catalog.log
+2026-03-23 00:12:40,436  INFO      ============================================================
+2026-03-23 00:23:07,082  INFO      =======================================================
+2026-03-23 00:23:07,083  INFO        CATALOG AUTOMATION — GEMINI v4
+2026-03-23 00:23:07,083  INFO      =======================================================
+2026-03-23 00:23:10,532  INFO        Gemini client ready (google-genai package)
+2026-03-23 00:23:10,549  INFO      Loaded 4 products
+2026-03-23 00:23:10,616  INFO      
+[1/4]  School desk
+2026-03-23 00:23:10,617  INFO        Blocked site — using image only
+2026-03-23 00:23:10,730  INFO        Image included
+2026-03-23 00:23:10,730  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:23:11,664  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:23:11,669  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:23:11,669  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:23:12,161  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:23:12,163  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:23:57,163  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:23:57,853  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:23:57,856  WARNING     Rate limit on gemini-2.0-flash — waiting 65s
+2026-03-23 00:25:02,857  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:25:03,280  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:25:03,283  WARNING     Rate limit on gemini-2.0-flash — waiting 85s
+2026-03-23 00:26:28,284  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:26:29,178  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:26:29,179  WARNING     Model gemini-1.5-flash not available — trying next
+2026-03-23 00:26:29,180  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:26:29,429  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-8b:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:26:29,430  WARNING     Model gemini-1.5-flash-8b not available — trying next
+2026-03-23 00:26:29,431  ERROR       FAILED: All Gemini models failed — check API key and quota
+2026-03-23 00:26:29,539  INFO        Waiting 15s...
+2026-03-23 00:26:44,540  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 00:26:45,653  INFO        Scraped 4000 chars from https://wanruifurniture.en.made-in-china.com/produ
+2026-03-23 00:26:45,716  INFO        Image included
+2026-03-23 00:26:45,716  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:26:46,163  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:26:46,164  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:26:46,164  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:26:46,471  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:26:46,472  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:28:39,024  INFO      =======================================================
+2026-03-23 00:28:39,024  INFO        CATALOG AUTOMATION — GEMINI v4
+2026-03-23 00:28:39,024  INFO      =======================================================
+2026-03-23 00:28:41,715  INFO        Gemini client ready (google-genai package)
+2026-03-23 00:28:41,725  INFO      Loaded 4 products
+2026-03-23 00:28:41,748  INFO      
+[1/4]  School desk
+2026-03-23 00:28:41,749  INFO        Blocked site — using image only
+2026-03-23 00:28:41,836  INFO        Image included
+2026-03-23 00:28:41,837  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:28:42,605  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:28:42,607  WARNING     Model gemini-1.5-flash not available — trying next
+2026-03-23 00:28:42,607  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:28:42,946  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:28:42,948  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:28:42,948  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:28:43,265  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:28:43,266  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:29:28,267  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:29:29,362  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:29:29,364  WARNING     Rate limit on gemini-2.0-flash — waiting 65s
+2026-03-23 00:30:34,365  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:30:35,083  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:30:35,087  WARNING     Rate limit on gemini-2.0-flash — waiting 85s
+2026-03-23 00:32:00,090  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:32:00,474  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-8b:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:32:00,476  WARNING     Model gemini-1.5-flash-8b not available — trying next
+2026-03-23 00:32:00,477  ERROR       FAILED: All Gemini models failed — check API key and quota
+2026-03-23 00:32:00,529  INFO        Waiting 15s...
+2026-03-23 00:32:15,531  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 00:32:16,931  INFO        Scraped 4000 chars from https://wanruifurniture.en.made-in-china.com/produ
+2026-03-23 00:32:17,005  INFO        Image included
+2026-03-23 00:32:17,006  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:32:17,647  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:32:17,648  WARNING     Model gemini-1.5-flash not available — trying next
+2026-03-23 00:32:17,649  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:32:17,985  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:32:17,987  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:32:17,987  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:32:18,217  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:32:18,219  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:33:03,219  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:33:03,919  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:33:03,921  WARNING     Rate limit on gemini-2.0-flash — waiting 65s
+2026-03-23 00:34:08,922  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:34:09,487  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:34:09,488  WARNING     Rate limit on gemini-2.0-flash — waiting 85s
+2026-03-23 00:35:34,521  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:35:35,400  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-8b:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:35:35,402  WARNING     Model gemini-1.5-flash-8b not available — trying next
+2026-03-23 00:35:35,403  ERROR       FAILED: All Gemini models failed — check API key and quota
+2026-03-23 00:35:35,496  INFO        Waiting 15s...
+2026-03-23 00:35:50,497  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 00:35:50,498  INFO        Blocked site — using image only
+2026-03-23 00:35:50,554  INFO        Image included
+2026-03-23 00:35:50,555  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:35:51,241  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:35:51,243  WARNING     Model gemini-1.5-flash not available — trying next
+2026-03-23 00:35:51,243  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:35:51,582  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:35:51,584  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:35:51,584  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:35:51,952  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:35:51,955  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:36:36,956  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:36:37,800  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:36:37,802  WARNING     Rate limit on gemini-2.0-flash — waiting 65s
+2026-03-23 00:37:42,803  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:37:43,583  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:37:43,585  WARNING     Rate limit on gemini-2.0-flash — waiting 85s
+2026-03-23 00:39:08,586  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:39:09,400  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-8b:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:39:09,401  WARNING     Model gemini-1.5-flash-8b not available — trying next
+2026-03-23 00:39:09,401  ERROR       FAILED: All Gemini models failed — check API key and quota
+2026-03-23 00:39:09,454  INFO        Waiting 15s...
+2026-03-23 00:39:24,455  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 00:39:24,455  INFO        Blocked site — using image only
+2026-03-23 00:39:24,520  INFO        Image included
+2026-03-23 00:39:24,521  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:39:25,325  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:39:25,326  WARNING     Model gemini-1.5-flash not available — trying next
+2026-03-23 00:39:25,327  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:39:25,594  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-04-17:generateContent "HTTP/1.1 404 Not Found"
+2026-03-23 00:39:25,596  WARNING     Model gemini-2.5-flash-preview-04-17 not available — trying next
+2026-03-23 00:39:25,596  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:39:25,895  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:39:25,896  WARNING     Rate limit on gemini-2.0-flash — waiting 45s
+2026-03-23 00:40:10,897  INFO      AFC is enabled with max remote calls: 10.
+2026-03-23 00:40:11,591  INFO      HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-03-23 00:40:11,593  WARNING     Rate limit on gemini-2.0-flash — waiting 65s
+2026-03-23 17:16:36,280  INFO      =======================================================
+2026-03-23 17:16:36,281  INFO        CATALOG AUTOMATION — ChatAnywhere Free API
+2026-03-23 17:16:36,282  INFO      =======================================================
+2026-03-23 17:16:36,678  INFO        AI client ready (ChatAnywhere free API)
+2026-03-23 17:16:36,688  INFO      Loaded 4 products from products_input.xlsx
+2026-03-23 17:16:36,714  INFO      
+[1/4]  School desk
+2026-03-23 17:16:36,714  INFO        Blocked site — using image + description only
+2026-03-23 17:16:36,812  INFO        Image included
+2026-03-23 17:16:38,984  INFO      HTTP Request: POST https://api.chatanywhere.tech/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-03-23 17:16:38,987  ERROR       FAILED: Error code: 403 - {'error': {'message': '免费API不支持多模态功能（图片分析），如有更多需求，请访问 https://api.chatanywhere.tech/#/shop 购买付费API。Free accounts do not support multimodal functionality (image analysis). If you have additional requirements, please visit https://api.chatanywhere.tech/#/shop to purchase a premium key.(当前请求使用的ApiKey: sk-1d4****hjYx)【如果您遇到问题，欢迎加入QQ群咨询：836739524】', 'type': 'chatanywhere_error', 'param': None, 'code': '403 FORBIDDEN'}}
+2026-03-23 17:16:39,011  INFO        Waiting 3s...
+2026-03-23 17:16:42,011  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 17:16:42,885  INFO        Scraped 4000 chars
+2026-03-23 17:16:42,930  INFO        Image included
+2026-03-23 17:16:43,695  INFO      HTTP Request: POST https://api.chatanywhere.tech/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-03-23 17:16:43,697  ERROR       FAILED: Error code: 403 - {'error': {'message': '免费API不支持多模态功能（图片分析），如有更多需求，请访问 https://api.chatanywhere.tech/#/shop 购买付费API。Free accounts do not support multimodal functionality (image analysis). If you have additional requirements, please visit https://api.chatanywhere.tech/#/shop to purchase a premium key.(当前请求使用的ApiKey: sk-1d4****hjYx)【如果您遇到问题，欢迎加入QQ群咨询：836739524】', 'type': 'chatanywhere_error', 'param': None, 'code': '403 FORBIDDEN'}}
+2026-03-23 17:16:43,718  INFO        Waiting 3s...
+2026-03-23 17:16:46,719  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 17:16:46,719  INFO        Blocked site — using image + description only
+2026-03-23 17:16:46,760  INFO        Image included
+2026-03-23 17:16:47,698  INFO      HTTP Request: POST https://api.chatanywhere.tech/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-03-23 17:16:47,700  ERROR       FAILED: Error code: 403 - {'error': {'message': '免费API不支持多模态功能（图片分析），如有更多需求，请访问 https://api.chatanywhere.tech/#/shop 购买付费API。Free accounts do not support multimodal functionality (image analysis). If you have additional requirements, please visit https://api.chatanywhere.tech/#/shop to purchase a premium key.(当前请求使用的ApiKey: sk-1d4****hjYx)【如果您遇到问题，欢迎加入QQ群咨询：836739524】', 'type': 'chatanywhere_error', 'param': None, 'code': '403 FORBIDDEN'}}
+2026-03-23 17:16:47,726  INFO        Waiting 3s...
+2026-03-23 17:16:50,726  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 17:16:50,727  INFO        Blocked site — using image + description only
+2026-03-23 17:16:50,772  INFO        Image included
+2026-03-23 17:16:51,535  INFO      HTTP Request: POST https://api.chatanywhere.tech/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-03-23 17:16:51,536  ERROR       FAILED: Error code: 403 - {'error': {'message': '免费API不支持多模态功能（图片分析），如有更多需求，请访问 https://api.chatanywhere.tech/#/shop 购买付费API。Free accounts do not support multimodal functionality (image analysis). If you have additional requirements, please visit https://api.chatanywhere.tech/#/shop to purchase a premium key.(当前请求使用的ApiKey: sk-1d4****hjYx)【如果您遇到问题，欢迎加入QQ群咨询：836739524】', 'type': 'chatanywhere_error', 'param': None, 'code': '403 FORBIDDEN'}}
+2026-03-23 17:16:51,556  INFO      
+Generating PowerPoint slides...
+2026-03-23 17:16:51,652  INFO      Saved 4 slides to catalog_slides.pptx
+2026-03-23 17:16:51,652  INFO      =======================================================
+2026-03-23 17:16:51,653  INFO        DONE! 0 success   4 failed
+2026-03-23 17:16:51,653  INFO        Excel  : catalog_data.xlsx
+2026-03-23 17:16:51,653  INFO        Slides : catalog_slides.pptx
+2026-03-23 17:16:51,653  INFO        Log    : catalog.log
+2026-03-23 17:16:51,653  INFO      =======================================================
+2026-03-23 18:55:28,203  INFO      =======================================================
+2026-03-23 18:55:28,204  INFO        CATALOG AUTOMATION — Official OpenAI API
+2026-03-23 18:55:28,204  INFO      =======================================================
+2026-03-23 18:55:29,027  INFO        AI client ready (Official OpenAI API — gpt-4o-mini)
+2026-03-23 18:55:29,042  INFO      Loaded 4 products from products_input.xlsx
+2026-03-23 18:55:29,070  INFO      
+[1/4]  School desk
+2026-03-23 18:55:29,070  INFO        Blocked site — using image + description only
+2026-03-23 18:55:29,175  INFO        Image included
+2026-03-23 18:55:34,638  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:34,662  INFO        Title: School Desk
+2026-03-23 18:55:34,802  INFO        SUCCESS
+2026-03-23 18:55:34,803  INFO        Waiting 2s...
+2026-03-23 18:55:36,803  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 18:55:38,334  INFO        Scraped 4000 chars
+2026-03-23 18:55:38,405  INFO        Image included
+2026-03-23 18:55:44,179  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:44,182  INFO        Title: Adjustable School Furniture Desk and Chair Set
+2026-03-23 18:55:44,234  INFO        SUCCESS
+2026-03-23 18:55:44,235  INFO        Waiting 2s...
+2026-03-23 18:55:46,236  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 18:55:46,237  INFO        Blocked site — using image + description only
+2026-03-23 18:55:46,292  INFO        Image included
+2026-03-23 18:55:49,423  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:49,425  INFO        Title: Student Desk and Chair Set with Storage Tray
+2026-03-23 18:55:49,471  INFO        SUCCESS
+2026-03-23 18:55:49,472  INFO        Waiting 2s...
+2026-03-23 18:55:51,472  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 18:55:51,473  INFO        Blocked site — using image + description only
+2026-03-23 18:55:51,529  INFO        Image included
+2026-03-23 18:55:55,217  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 18:55:55,220  INFO        Title: Classroom Student Desk and Chair Set
+2026-03-23 18:55:55,262  INFO        SUCCESS
+2026-03-23 18:55:55,263  INFO      
+Generating PowerPoint slides...
+2026-03-23 18:55:55,401  INFO      Saved 4 slides to catalog_slides.pptx
+2026-03-23 18:55:55,402  INFO      =======================================================
+2026-03-23 18:55:55,402  INFO        DONE!  4 success   0 failed
+2026-03-23 18:55:55,402  INFO        Excel  : catalog_data.xlsx
+2026-03-23 18:55:55,403  INFO        Slides : catalog_slides.pptx
+2026-03-23 18:55:55,403  INFO        Log    : catalog.log
+2026-03-23 18:55:55,403  INFO      =======================================================
+2026-03-23 19:13:30,208  INFO      ============================================================
+2026-03-23 19:13:30,208  INFO        CATALOG AUTOMATION — PROFESSIONAL EDITION
+2026-03-23 19:13:30,209  INFO      ============================================================
+2026-03-23 19:13:30,960  INFO        OpenAI client ready
+2026-03-23 19:13:30,974  INFO      Loaded 4 products from products_input.xlsx
+2026-03-23 19:13:31,049  INFO      
+[1/4]  School desk
+2026-03-23 19:13:31,050  INFO        URL: (none)
+2026-03-23 19:13:31,053  INFO        Google search: School desk product specifications dimensions
+2026-03-23 19:13:32,333  INFO        No web data — using image + description only
+2026-03-23 19:13:32,448  INFO        Image attached (high detail)
+2026-03-23 19:13:39,855  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:13:39,888  INFO        ✓ Title      : Student School Desk with Chair Set
+2026-03-23 19:13:39,888  INFO        ✓ Model      : N/A
+2026-03-23 19:13:39,888  INFO        ✓ Dimensions : 60 x 45 x 75 cm
+2026-03-23 19:13:39,888  INFO        ✓ Material   : Powder-coated steel frame, HDPE plastic seat
+2026-03-23 19:13:39,949  INFO        Waiting 2s...
+2026-03-23 19:13:41,951  INFO      
+[2/4]  Student Study Desk and Chair Set
+2026-03-23 19:13:41,952  INFO        URL: (none)
+2026-03-23 19:13:41,953  INFO        Google search: Student Study Desk and Chair Set product specifications dimensions
+2026-03-23 19:13:43,090  INFO        No web data — using image + description only
+2026-03-23 19:13:43,150  INFO        Image attached (high detail)
+2026-03-23 19:13:49,323  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:13:49,326  INFO        ✓ Title      : Student Study Desk and Chair Set
+2026-03-23 19:13:49,326  INFO        ✓ Model      : N/A
+2026-03-23 19:13:49,327  INFO        ✓ Dimensions : 60 x 45 x 75 cm
+2026-03-23 19:13:49,327  INFO        ✓ Material   : Powder-coated steel frame, HDPE plastic seat
+2026-03-23 19:13:49,372  INFO        Waiting 2s...
+2026-03-23 19:13:51,373  INFO      
+[3/4]  Student Desk and Chair Set with Storage Tray
+2026-03-23 19:13:51,373  INFO        URL: (none)
+2026-03-23 19:13:51,374  INFO        Google search: Student Desk and Chair Set with Storage Tray product specifications dimensions
+2026-03-23 19:13:52,660  INFO        No web data — using image + description only
+2026-03-23 19:13:52,718  INFO        Image attached (high detail)
+2026-03-23 19:13:57,925  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:13:57,928  INFO        ✓ Title      : Student Desk and Chair Set with Storage Tray
+2026-03-23 19:13:57,928  INFO        ✓ Model      : N/A
+2026-03-23 19:13:57,928  INFO        ✓ Dimensions : 60 x 45 x 75 cm
+2026-03-23 19:13:57,928  INFO        ✓ Material   : Powder-coated steel frame, HDPE plastic seat and tabletop
+2026-03-23 19:13:57,983  INFO        Waiting 2s...
+2026-03-23 19:13:59,984  INFO      
+[4/4]  Classroom Student Desk and Chair Set
+2026-03-23 19:13:59,985  INFO        URL: (none)
+2026-03-23 19:13:59,985  INFO        Google search: Classroom Student Desk and Chair Set product specifications dimensions
+2026-03-23 19:14:01,168  INFO        No web data — using image + description only
+2026-03-23 19:14:01,231  INFO        Image attached (high detail)
+2026-03-23 19:14:10,422  INFO      HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-23 19:14:10,425  INFO        ✓ Title      : Classroom Student Desk and Chair Set
+2026-03-23 19:14:10,425  INFO        ✓ Model      : N/A
+2026-03-23 19:14:10,425  INFO        ✓ Dimensions : 60 x 45 x 75 cm
+2026-03-23 19:14:10,426  INFO        ✓ Material   : Powder-coated steel frame, HDPE plastic top and seat
+2026-03-23 19:14:10,470  INFO      
+Generating professional PowerPoint...
+2026-03-23 19:14:10,668  INFO      Saved PPTX → catalog_slides.pptx  (4 product slides)
+2026-03-23 19:14:10,669  INFO      ============================================================
+2026-03-23 19:14:10,669  INFO        DONE!  4 success   0 failed
+2026-03-23 19:14:10,669  INFO        Excel  → catalog_data.xlsx
+2026-03-23 19:14:10,670  INFO        Slides → catalog_slides.pptx
+2026-03-23 19:14:10,670  INFO        Log    → catalog.log
+2026-03-23 19:14:10,670  INFO      ============================================================
+2026-03-25 12:43:49,770  INFO      =======================================================
+2026-03-25 12:43:49,772  INFO        CATALOG AUTOMATION â€” Official OpenAI API
+2026-03-25 12:43:49,773  INFO      =======================================================
+2026-03-25 12:43:49,773  ERROR     Paste your OpenAI API key at the top of the script!
+2026-03-25 12:43:49,773  ERROR     Get your key at: platform.openai.com/api-keys

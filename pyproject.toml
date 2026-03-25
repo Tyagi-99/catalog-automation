@@ -1,0 +1,38 @@
+[project]
+name = "catalog-automation"
+version = "0.1.0"
+description = "OCR-first product catalog automation for images, JSON, Excel, and PowerPoint exports."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12.3",
+  "fastapi>=0.115.12",
+  "openai>=1.68.0",
+  "openpyxl>=3.1.5",
+  "pillow>=11.1.0",
+  "pydantic>=2.11.0",
+  "python-dotenv>=1.0.1",
+  "python-multipart>=0.0.20",
+  "python-pptx>=1.0.2",
+  "rapidocr-onnxruntime>=1.4.4",
+  "requests>=2.32.3",
+  "uvicorn>=0.34.0",
+]
+
+[project.scripts]
+catalog-pipeline = "catalog_automation.cli:main"
+catalog-api = "catalog_automation.api:run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/catalog_automation"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/catalog_automation",
+  "README.md",
+  ".env.example",
+]

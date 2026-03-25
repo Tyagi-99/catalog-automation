@@ -1,0 +1,2 @@
+"""Catalog automation package."""
+

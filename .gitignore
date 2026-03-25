@@ -1,0 +1,11 @@
+.uv-cache/
+.venv/
+outputs/
+data/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+frontend/node_modules/
+frontend/.next/
+.env
