@@ -1,104 +1,161 @@
-# Catalog Automation
+# 🚀 Catalog Automation System
 
-A deployable OCR-first catalog automation stack for product-card images.
+An AI-powered system that converts raw product data (Excel + Images) into clean, professional product catalogs automatically.
 
-## What is included
+---
 
-- Python pipeline for OCR, AI structuring, JSON, Excel, and PowerPoint exports
-- FastAPI backend for uploads, run tracking, review queue, and export downloads
-- Next.js frontend for dashboard, run creation, review, and exports
-- Docker files for backend and frontend
+## 📌 Problem
 
-## Architecture
+Creating product catalogs manually is:
 
-1. Upload workbook and product images from the frontend
-2. FastAPI stores the run under `data/runs/<run_id>`
-3. Background processing starts the OCR-first pipeline
-4. Product records are written to JSON, Excel, and PowerPoint outputs
-5. Low-confidence records appear in the review queue
-6. Reviewer approvals regenerate exports from the updated record set
+* Time-consuming
+* Repetitive
+* Error-prone
 
-## Backend setup
+Teams waste hours designing slides, adjusting layouts, and formatting product data.
 
-PowerShell:
+---
 
-```powershell
-cd D:\catalog_automation
-Copy-Item .env.example .env
+## 💡 Solution
+
+This system automates the entire workflow:
+
+➡️ Upload Excel + Images
+➡️ AI processes product data
+➡️ Generates structured content
+➡️ Exports ready-to-use catalog slides
+
+---
+
+## ✨ Features
+
+* 📊 Excel-based product input
+* 🧠 AI-powered content generation (OpenAI)
+* 🖼️ Image processing & enhancement
+* 📑 Automated catalog (PPT) generation
+* 🔁 Re-run & review workflow
+* 🌐 Web-based UI (React frontend)
+
+---
+
+## 🏗️ Tech Stack
+
+**Frontend**
+
+* React / Next.js
+* TypeScript
+
+**Backend**
+
+* Python
+* FastAPI
+
+**AI**
+
+* OpenAI API
+
+**Other**
+
+* Docker
+* Excel Processing
+* Image Handling
+
+---
+
+## 📂 Project Structure
+
+```
+catalog-automation/
+│
+├── frontend/          # React UI
+├── src/              # Core backend logic
+├── data/             # Input files (Excel, images)
+├── images/           # Product images
+├── catalog_openai.py # Main script
+├── docker-compose.yml
+└── README.md
 ```
 
-Fill in `OPENAI_API_KEY` inside `.env`.
+---
 
-Install backend dependencies:
+## ⚙️ How It Works
 
-```powershell
-$env:UV_CACHE_DIR="$PWD\.uv-cache"
-uv sync
+1. Upload product Excel file
+2. System extracts product data
+3. AI enhances descriptions
+4. Images are processed
+5. Catalog slides are generated
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/Tyagi-99/catalog-automation.git
+cd catalog-automation
 ```
 
-Run the backend API:
+### 2. Setup backend
 
-```powershell
-.\.venv\Scripts\catalog-api.exe
+```bash
+pip install -r requirements.txt
 ```
 
-Backend URL:
+### 3. Add environment variables
 
-- `http://localhost:8000`
-- Swagger docs: `http://localhost:8000/docs`
+Create `.env` file:
 
-## Frontend setup
-
-```powershell
-cd D:\catalog_automation\frontend
-Copy-Item .env.example .env.local
-npm.cmd install
-npm.cmd run dev
+```
+OPENAI_API_KEY=your_api_key_here
 ```
 
-Frontend URL:
+### 4. Run project
 
-- `http://localhost:3000`
-
-## Upload flow
-
-The `New Run` screen accepts:
-
-- workbook only
-- images only
-- workbook + images
-
-If you upload only images, the backend auto-generates a workbook.
-
-## API endpoints
-
-- `GET /health`
-- `GET /dashboard`
-- `GET /runs`
-- `GET /runs/{run_id}`
-- `GET /review`
-- `POST /runs`
-- `PATCH /runs/{run_id}/products/{product_id}`
-- `GET /runs/{run_id}/exports`
-- `GET /runs/{run_id}/exports/{export_type}/download`
-- `GET /runs/{run_id}/products/{product_id}/image`
-
-## Local deployment with Docker
-
-Create `.env` first, then run:
-
-```powershell
-docker compose up --build
+```bash
+python catalog_openai.py
 ```
 
-Services:
+---
 
-- frontend: `http://localhost:3000`
-- backend: `http://localhost:8000`
+## 🖼️ Screenshots
 
-## Notes
+> (Add screenshots here)
 
-- Runs and generated outputs are stored under `data/`
-- Review approvals regenerate Excel, PowerPoint, and JSON exports
-- The frontend falls back gracefully if the backend has no runs yet
-- Existing legacy scripts were left in place, but the deployable stack is the FastAPI backend plus the `frontend/` app
+* UI Dashboard
+* Excel Input
+* Generated Catalog Slides
+
+---
+
+## 🔥 Future Improvements
+
+* Drag & drop UI
+* Template customization
+* Multi-language support
+* Cloud deployment
+
+---
+
+## 👨‍💻 Author
+
+**Davish (Tyagi-99)**
+
+* Passionate about AI, Automation & Web Development
+* Building real-world projects
+
+---
+
+## ⭐ Support
+
+If you like this project:
+👉 Star the repo
+👉 Share it
+👉 Contribute
+
+---
+
+## 📬 Contact
+
+Feel free to connect for collaboration or opportunities.
