@@ -1,161 +1,109 @@
-# 🚀 Catalog Automation System
+# AI Catalog Automation
 
-An AI-powered system that converts raw product data (Excel + Images) into clean, professional product catalogs automatically.
+An AI-assisted pipeline that turns raw product data (Excel files and product images) into ready-to-use PowerPoint catalog slides. Built at Avon International to automate repetitive catalog preparation.
 
----
+## Problem
 
-## 📌 Problem
+Preparing product catalogs by hand means copying data out of spreadsheets, writing descriptions, cleaning up images, and laying out slides one product at a time. It is slow, repetitive, and easy to get wrong.
 
-Creating product catalogs manually is:
+## Solution
 
-* Time-consuming
-* Repetitive
-* Error-prone
+1. Upload an Excel product sheet and product images (or vendor files).
+2. The pipeline extracts product fields, using OCR (RapidOCR) where data only exists inside images.
+3. The OpenAI API writes and improves product descriptions.
+4. Images are processed and normalized.
+5. A PowerPoint catalog is exported, and each run can be reviewed, edited, and re-run from the web UI.
 
-Teams waste hours designing slides, adjusting layouts, and formatting product data.
+## Features
 
----
+- Excel-based product input (`openpyxl`)
+- OCR for image-based product data (`rapidocr-onnxruntime`)
+- AI-generated and improved product descriptions (OpenAI API)
+- Image processing and normalization (Pillow)
+- PowerPoint catalog export (`python-pptx`)
+- Run history, review queue, product edits, and re-runs through a FastAPI backend
+- Export downloads (catalog and data exports)
+- Docker Compose setup for backend and frontend
 
-## 💡 Solution
+## Tech Stack
 
-This system automates the entire workflow:
+| Layer | Technology |
+| --- | --- |
+| Backend | Python 3.11+, FastAPI, Pydantic, Uvicorn |
+| AI / OCR | OpenAI API, RapidOCR |
+| Data & export | openpyxl (Excel), python-pptx (PowerPoint), Pillow (images) |
+| Frontend | Next.js 15, React 19, TypeScript |
+| Packaging | Docker, Docker Compose, uv (`pyproject.toml`) |
 
-➡️ Upload Excel + Images
-➡️ AI processes product data
-➡️ Generates structured content
-➡️ Exports ready-to-use catalog slides
+## Repository Layout
 
----
-
-## ✨ Features
-
-* 📊 Excel-based product input
-* 🧠 AI-powered content generation (OpenAI)
-* 🖼️ Image processing & enhancement
-* 📑 Automated catalog (PPT) generation
-* 🔁 Re-run & review workflow
-* 🌐 Web-based UI (React frontend)
-
----
-
-## 🏗️ Tech Stack
-
-**Frontend**
-
-* React / Next.js
-* TypeScript
-
-**Backend**
-
-* Python
-* FastAPI
-
-**AI**
-
-* OpenAI API
-
-**Other**
-
-* Docker
-* Excel Processing
-* Image Handling
-
----
-
-## 📂 Project Structure
-
-```
-catalog-automation/
-│
-├── frontend/          # React UI
-├── src/              # Core backend logic
-├── data/             # Input files (Excel, images)
-├── images/           # Product images
-├── catalog_openai.py # Main script
-├── docker-compose.yml
-└── README.md
+```text
+src/catalog_automation/   Core pipeline: OCR, AI, pipeline, exporters, FastAPI app, CLI
+frontend/                 Next.js web UI for review and re-runs
+images/                   Sample product images
+catalog_openai.py         Standalone catalog generation script
+product_catalog_automation_v2.py
+catalog_data.xlsx         Sample catalog data
+products_input.xlsx       Sample product input
+docker-compose.yml        Backend (port 8000) + frontend (port 3000)
+Dockerfile.backend
+.env.example              Environment variable template
 ```
 
----
+## API Overview (FastAPI)
 
-## ⚙️ How It Works
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| GET | `/health` | Health check |
+| GET | `/dashboard` | Dashboard summary |
+| POST | `/runs` | Start a new catalog run |
+| GET | `/runs` | List runs |
+| GET | `/runs/{run_id}` | Run details |
+| GET | `/runs/{run_id}/products` | Products in a run |
+| POST | `/runs/{run_id}/rerun` | Re-run a catalog |
+| GET | `/review` | Review queue |
+| GET | `/runs/{run_id}/exports` | List exports |
+| GET | `/runs/{run_id}/exports/{export_type}/download` | Download an export |
 
-1. Upload product Excel file
-2. System extracts product data
-3. AI enhances descriptions
-4. Images are processed
-5. Catalog slides are generated
+## Getting Started
 
----
-
-## 🚀 Getting Started
-
-### 1. Clone the repo
+### Option A: Docker Compose
 
 ```bash
 git clone https://github.com/Tyagi-99/catalog-automation.git
 cd catalog-automation
+cp .env.example .env      # set OPENAI_API_KEY
+docker compose up --build
 ```
 
-### 2. Setup backend
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:8000
+
+### Option B: Local Python
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/Tyagi-99/catalog-automation.git
+cd catalog-automation
+python -m venv .venv && source .venv/bin/activate
+pip install .
+cp .env.example .env      # set OPENAI_API_KEY
+catalog-api               # start the FastAPI backend
+# or
+catalog-pipeline          # run the pipeline from the command line
 ```
 
-### 3. Add environment variables
-
-Create `.env` file:
-
-```
-OPENAI_API_KEY=your_api_key_here
-```
-
-### 4. Run project
+Frontend:
 
 ```bash
-python catalog_openai.py
+cd frontend
+npm install
+npm run dev
 ```
 
----
+## Environment Variables
 
-## 🖼️ Screenshots
+See `.env.example`. The main one is `OPENAI_API_KEY`; other settings control the model, catalog title, image size limits, and the allowed frontend origin.
 
-> (Add screenshots here)
+## Author
 
-* UI Dashboard
-* Excel Input
-* Generated Catalog Slides
-
----
-
-## 🔥 Future Improvements
-
-* Drag & drop UI
-* Template customization
-* Multi-language support
-* Cloud deployment
-
----
-
-## 👨‍💻 Author
-
-**Davish (Tyagi-99)**
-
-* Passionate about AI, Automation & Web Development
-* Building real-world projects
-
----
-
-## ⭐ Support
-
-If you like this project:
-👉 Star the repo
-👉 Share it
-👉 Contribute
-
----
-
-## 📬 Contact
-
-Feel free to connect for collaboration or opportunities.
+**Husain Ahmed** · [github.com/Tyagi-99](https://github.com/Tyagi-99) · [husain@erhusain.com](mailto:husain@erhusain.com)
