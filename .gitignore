@@ -9,3 +9,17 @@ __pycache__/
 frontend/node_modules/
 frontend/.next/
 .env
+
+# Secrets and local env
+.env
+.env.local
+frontend/.env.local
+
+# Logs
+*.log
+
+# Office lock files and generated outputs
+~$*
+catalog_data.xlsx
+catalog_slides.pptx
+products_input.xlsx

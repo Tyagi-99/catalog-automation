@@ -2,6 +2,8 @@
 
 An AI-assisted pipeline that turns raw product data (Excel files and product images) into ready-to-use PowerPoint catalog slides. Built at Avon International to automate repetitive catalog preparation.
 
+![Dashboard](docs/screenshots/home.png)
+
 ## Problem
 
 Preparing product catalogs by hand means copying data out of spreadsheets, writing descriptions, cleaning up images, and laying out slides one product at a time. It is slow, repetitive, and easy to get wrong.
@@ -13,6 +15,25 @@ Preparing product catalogs by hand means copying data out of spreadsheets, writi
 3. The OpenAI API writes and improves product descriptions.
 4. Images are processed and normalized.
 5. A PowerPoint catalog is exported, and each run can be reviewed, edited, and re-run from the web UI.
+
+## How it works
+
+```text
+Excel sheet + product images
+        │
+        ▼
+  1. Read rows        openpyxl: image_path, short_description, vendor_url
+  2. Extract text     RapidOCR reads specs printed on the product images
+  3. Write content    OpenAI API turns raw fields into clean titles, overviews and features
+  4. Score + route    low-confidence or failed items go to a human review queue
+  5. Export           Excel workbook, PowerPoint deck and JSON from the same approved records
+```
+
+| Review queue | Exports |
+| --- | --- |
+| ![Review queue](docs/screenshots/review.png) | ![Exports](docs/screenshots/exports.png) |
+
+Screenshots use the frontend's built-in sample data (`frontend/lib/mock-data.ts`).
 
 ## Features
 
@@ -43,8 +64,7 @@ frontend/                 Next.js web UI for review and re-runs
 images/                   Sample product images
 catalog_openai.py         Standalone catalog generation script
 product_catalog_automation_v2.py
-catalog_data.xlsx         Sample catalog data
-products_input.xlsx       Sample product input
+docs/screenshots/         README screenshots
 docker-compose.yml        Backend (port 8000) + frontend (port 3000)
 Dockerfile.backend
 .env.example              Environment variable template
@@ -99,6 +119,10 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Input format
+
+Create `products_input.xlsx` with one product per row and the columns `image_path`, `short_description` and `vendor_url` (optional). Put the images in `images/`. Generated files (`catalog_data.xlsx`, `catalog_slides.pptx`) and logs are git-ignored.
 
 ## Environment Variables
 
